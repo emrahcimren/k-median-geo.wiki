@@ -9,6 +9,16 @@ this number is commonly denoted k.
 
 ### Parameters
 
+$d_{i}$: Demand at store $i$.
+
+$c_{ij}$: Distance between store $i$ and facility $j$.
+
+$q^{-}_k$: Minimum number of elements in cluster $k$.
+
+$q^{+}_k$: Maximum number of elements in cluster $k$.
+
+$b_k$: Maximum demand at cluster $k$.
+
 ### Variables 
 
 $x_{ik}=1$ if store $i$ is assigned to cluster $k$; 0 otherwise.
