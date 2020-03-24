@@ -49,4 +49,4 @@ $\sum_{i\in N}x_{ij} \ge $q^{-}_j \forall j\in M$.
 
 $\sum_{i\in N}x_{ij} \le $q^{+}_j \forall j\in M$.
 
-$\sum_{i\in N}x_{ij} \le $q^{+}_j \forall j\in M$.
+$\sum_{i\in N}d_ix_{ij} \le $b_j \forall j\in M$.
