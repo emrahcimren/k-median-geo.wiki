@@ -7,6 +7,14 @@ from each customer to the closest facility is minimized.
 Often, the number of facilities to be selected is predetermined in advance; 
 this number is commonly denoted k.
 
+### Sets
+
+$N$: Set of stores.
+
+$M$: Set of facilities.
+
+$K$: Set of clusters.
+
 ### Parameters
 
 $d_{i}$: Demand at store $i$.
