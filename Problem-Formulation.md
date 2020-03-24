@@ -34,4 +34,12 @@ $x_{ij}=1$ if store $i$ is assigned to facility $j$; 0 otherwise.
 $y_{j}=1$ if facility $j$ is selected; 0 otherwise.
 ### Formulation
 
-$min \sum_{i\in N}\sum_{j\in M}c_{ij}x_{ij}$
+minimize $\sum_{i\in N}\sum_{j\in M}c_{ij}x_{ij}$
+
+subject to
+
+$\sum_{j \in M}x_{ij}=1 \forall i \in N$.
+
+$\sum_{j\in M}y_{j}=k$.
+
+$x_{ij}\le y_j \forall i\in N, j\in M$. 
