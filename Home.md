@@ -8,7 +8,7 @@ Select a given number of facilities from possible points in a graph, in such a w
 from each customer to the closest facility is minimized.
 
 Often, the number of facilities to be selected is predetermined in advance; 
-this number is commonly denoted $$k$$.
+this number is commonly denoted $k$.
 
 
 
