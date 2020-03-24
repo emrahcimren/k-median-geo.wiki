@@ -7,3 +7,4 @@ from each customer to the closest facility is minimized.
 Often, the number of facilities to be selected is predetermined in advance; 
 this number is commonly denoted k.
 
+![](formulation.PNG)
