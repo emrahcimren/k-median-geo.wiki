@@ -33,4 +33,10 @@ $x_{ik}=1$ if store $i$ is assigned to cluster $k$; 0 otherwise.
 
 $y_{jk}=1$ if cluster $k$ is assigned to facility $j$; 0 otherwise.
 
+$w_{ij}=1$ if store $i$ is assigned to facility $j$; 0 otherwise.
+
 $z_{j}=1$ if facility $j$ is selected; 0 otherwise.
+
+### Formulation
+
+$min \sum_{i\in N}\sum_{j\in M}c_{ij}x_{i
