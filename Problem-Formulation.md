@@ -39,4 +39,4 @@ $z_{j}=1$ if facility $j$ is selected; 0 otherwise.
 
 ### Formulation
 
-$min \sum_{i\in N}\sum_{j\in M}c_{ij}x_{i
+$min \sum_{i\in N}\sum_{j\in M}c_{ij}w_{ij}$
